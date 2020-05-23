@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<html>
+    <head>
+        <title>Initialize Parking Area</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <body>
+      <form method="get" action="successful">
+        <div><center><h1>Initialize Parking Area</h1></center></div>
+          <fieldset>
+          <h3>Total Number of Parking Space: </h3>
+          <input type ="number" name="ts" min="1" value ="50" /><br>
+          <h3>Parking Space in Each Floor: </h3> 
+          <input type ="number" name = "ef" min="0" value="10"/><br>
+        </fieldset><br>
+        <fieldset>
+          <h3>Priority Parking</h3>
+          <label for="disabled">Disabled :</label>
+          <input type="text" name="disabled" value=1 /><br><br>
+          <label for="electric">Electric :</label>
+          <input type="text" name="electric" value=1 /><br><br>
+          <label for="carpool">Carpool :</label>
+          <input type="text" name="carpool" value=1 /><br><br>
+        </fieldset>
+        <center><input type="submit" value="Submit" />
+        <input type="reset" value="Clear" /></center>
+        
+      </form>
+    </body>
+</html>
